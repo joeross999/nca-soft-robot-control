@@ -1,0 +1,25 @@
+run_name,key,value
+useful-bat-414,action_distance_weights,"[0.16     0.048    0.0144   0.00432  0.001296]"
+useful-bat-414,embedding_size,4
+useful-bat-414,encoding_loss_weight,0.05
+useful-bat-414,hidden_size,64
+useful-bat-414,memory_decay_factor,0.1
+useful-bat-414,memory_size,16
+useful-bat-414,message_decay_factor,0.1
+useful-bat-414,message_size,8
+useful-bat-414,message_step_count,4
+useful-bat-414,observation_size,23
+useful-bat-414,smooth_loss_beta,0.1
+useful-bat-414,window_size,40
+whimsical-boar-406,action_distance_weights,"[0.16     0.048    0.0144   0.00432  0.001296]"
+whimsical-boar-406,embedding_size,4
+whimsical-boar-406,encoding_loss_weight,0.1
+whimsical-boar-406,hidden_size,128
+whimsical-boar-406,memory_decay_factor,0.1
+whimsical-boar-406,memory_size,32
+whimsical-boar-406,message_decay_factor,1
+whimsical-boar-406,message_size,16
+whimsical-boar-406,message_step_count,4
+whimsical-boar-406,observation_size,23
+whimsical-boar-406,smooth_loss_beta,0.1
+whimsical-boar-406,window_size,40

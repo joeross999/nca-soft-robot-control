@@ -1,0 +1,32 @@
+# Python 3.10 is required: evogym 2.0.0 is published for Python 3.7 to 3.10 only.
+#
+# These are the direct dependencies, pinned to the versions the project was developed and
+# run with. pip resolves everything else. requirements-freeze.txt is the complete
+# `pip freeze` that was submitted with the project (macOS, Apple Silicon).
+
+# Simulator, and the package needed to unpickle the pretrained expert policies
+evogym==2.0.0
+egdatasets @ git+https://github.com/EvolutionGym/evogym-datasets.git@c85123c83d8337b3803257d73a4ab0b2ef9dc2b3
+gymnasium==1.2.3
+gym==0.26.2
+stable-baselines3==2.8.0
+# evogym imports pkg_resources, which setuptools warns may be removed from version 81
+setuptools<81
+
+# Models and training
+numpy==1.26.4
+torch==2.11.0
+cma==4.4.4
+multiprocess==0.70.19
+optuna==4.8.0
+
+# Data, experiment tracking and video output
+datasets==4.8.4
+pandas==2.3.3
+mlflow==3.11.1
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+
+# Only needed to open the notebooks
+notebook==7.5.6
+ipykernel==7.2.0

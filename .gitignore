@@ -1,0 +1,19 @@
+# Local environment
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# README draft: rename to README.md when it is ready to publish
+README.draft.md
+
+# Written at run time
+mlflow.db
+mlruns/
+mlartifacts/
+mlflow-artifacts/
+checkpoints/
+episode_recordings/
+expert_episodes_cache/
