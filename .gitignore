@@ -5,6 +5,8 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+# Word lock files
+~$*
 
 # README draft: rename to README.md when it is ready to publish
 README.draft.md
