@@ -33,10 +33,10 @@ Training curves tracked in MLFlow seen below.
 ![Training curves for the large model](model_05_resources/model_metrics.png)
 
 Episodes recorded at the end of training show performance across bodies in and out of the training sample.
-[a training body](model_05_resources/recorded_trajectory_089634cf-b809-4856-be44-11d0ee2e05d5_epoch_24999.mp4)
+![a training body](model_05_resources/training_body_089634cf.gif)
 *This body was seen during training*
 
-[a held-out body](model_05_resources/recorded_trajectory_HOLDOUT_670fa52f-82b3-4c95-a9de-f5cde27d1bf8_epoch_24999.mp4)
+![a held-out body](model_05_resources/held_out_body_670fa52f.gif)
 *This body was not seen*
 
 ### How it works
