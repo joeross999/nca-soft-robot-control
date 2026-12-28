@@ -12,7 +12,7 @@ A single shared weight Neural Cellular Automata (NCA) model, trained via DAgger 
   - [2:23 Short video](https://www.youtube.com/watch?v=TzsWR2xbC0k)
   - [16 Minute Report](https://www.youtube.com/watch?v=pn5NzqMILoM )
 
-> AI disclosure: Cursor and claude code were used during development of the project code, all writeups and reports were written by hand.
+> AI disclosure: Claude was used in developing the code that inspired this project.  The basic architecture for the NCA was developed there prior to the course.  This repo has been prepared with the help of AI.
 
 ### The Idea
 
